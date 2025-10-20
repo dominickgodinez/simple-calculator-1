@@ -1,0 +1,173 @@
+/* Clean Calculator Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    background: #1a1a2e;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    width: 340px;
+    max-width: 90vw;
+}
+
+/* Display Section */
+.display-section {
+    position: relative;
+}
+
+.memory-indicator {
+    position: absolute;
+    top: 8px;
+    left: 12px;
+    background: #e74c3c;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: bold;
+    display: none;
+    z-index: 10;
+}
+
+.memory-indicator.active {
+    display: block;
+}
+
+.display {
+    width: 100%;
+    height: 70px;
+    background: #0f0f1e;
+    border: 2px solid #2c3e50;
+    border-radius: 10px;
+    color: #00ff88;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: right;
+    padding: 15px;
+    font-family: monospace;
+    box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.display::placeholder {
+    color: #2c3e50;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.btn {
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.5);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.btn-memory {
+    background: #8e44ad;
+    color: white;
+    font-size: 15px;
+}
+
+.btn-function {
+    background: #34495e;
+    color: #3498db;
+    font-size: 20px;
+}
+
+.btn-constant {
+    background: #16a085;
+    color: white;
+    font-size: 20px;
+}
+
+.btn-number {
+    background: #2d2d44;
+    color: white;
+    font-size: 22px;
+}
+
+.btn-operator {
+    background: #e67e22;
+    color: white;
+    font-size: 24px;
+}
+
+.btn-clear {
+    background: #e74c3c;
+    color: white;
+    font-size: 20px;
+}
+
+.btn-delete {
+    background: #d35400;
+    color: white;
+    font-size: 22px;
+}
+
+.btn-equals {
+    background: #27ae60;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+        padding: 15px;
+    }
+    
+    .btn {
+        height: 50px;
+        font-size: 16px;
+    }
+    
+    .display {
+        height: 65px;
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 320px) {
+    .btn {
+        height: 45px;
+        font-size: 14px;
+    }
+    
+    .display {
+        font-size: 20px;
+        height: 45px;
+    }
+}

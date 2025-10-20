@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <!-- Display Section -->
+            <div class="display-section">
+                <span id="memory-indicator" class="memory-indicator">M</span>
+                <input type="text" id="display" class="display" readonly placeholder="0">
+            </div>
+
+            <!-- Calculator Buttons -->
+            <div class="buttons">
+                <!-- Row 1: Memory Functions -->
+                <button class="btn btn-memory" onclick="calc.memoryClear()">MC</button>
+                <button class="btn btn-memory" onclick="calc.memoryRecall()">MR</button>
+                <button class="btn btn-memory" onclick="calc.memoryAdd()">M+</button>
+                <button class="btn btn-memory" onclick="calc.memoryStore()">MS</button>
+
+                <!-- Row 2: Special Functions -->
+                <button class="btn btn-function" onclick="calc.append('(')">(</button>
+                <button class="btn btn-function" onclick="calc.append(')')">)</button>
+                <button class="btn btn-function" onclick="calc.squareRoot()">√</button>
+                <button class="btn btn-function" onclick="calc.square()">x²</button>
+
+                <!-- Row 3: Advanced Functions -->
+                <button class="btn btn-function" onclick="calc.factorial()">n!</button>
+                <button class="btn btn-function" onclick="calc.append('^')">^</button>
+                <button class="btn btn-constant" onclick="calc.insertConstant('π')">π</button>
+                <button class="btn btn-constant" onclick="calc.insertConstant('e')">e</button>
+
+                <!-- Row 4: Clear and Basic Operations -->
+                <button class="btn btn-clear" onclick="calc.clear()">C</button>
+                <button class="btn btn-delete" onclick="calc.backspace()">⌫</button>
+                <button class="btn btn-operator" onclick="calc.append('%')">%</button>
+                <button class="btn btn-operator" onclick="calc.append('÷')">÷</button>
+
+                <!-- Row 5: Numbers (7-9) and Multiply -->
+                <button class="btn btn-number" onclick="calc.append('7')">7</button>
+                <button class="btn btn-number" onclick="calc.append('8')">8</button>
+                <button class="btn btn-number" onclick="calc.append('9')">9</button>
+                <button class="btn btn-operator" onclick="calc.append('×')">×</button>
+
+                <!-- Row 6: Numbers (4-6) and Subtract -->
+                <button class="btn btn-number" onclick="calc.append('4')">4</button>
+                <button class="btn btn-number" onclick="calc.append('5')">5</button>
+                <button class="btn btn-number" onclick="calc.append('6')">6</button>
+                <button class="btn btn-operator" onclick="calc.append('-')">-</button>
+
+                <!-- Row 7: Numbers (1-3) and Add -->
+                <button class="btn btn-number" onclick="calc.append('1')">1</button>
+                <button class="btn btn-number" onclick="calc.append('2')">2</button>
+                <button class="btn btn-number" onclick="calc.append('3')">3</button>
+                <button class="btn btn-operator" onclick="calc.append('+')">+</button>
+
+                <!-- Row 8: Zero, Decimal, Sign, Equals -->
+                <button class="btn btn-number" onclick="calc.append('0')">0</button>
+                <button class="btn btn-number" onclick="calc.append('.')">.</button>
+                <button class="btn btn-function" onclick="calc.toggleSign()">±</button>
+                <button class="btn btn-equals" onclick="calc.calculate()">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
